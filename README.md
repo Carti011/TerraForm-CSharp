@@ -142,19 +142,6 @@ TerraForm-CSharp/
 
 ---
 
-## Cobertura da rubrica
-
-| Item | Pontos | Onde está implementado |
-|---|---:|---|
-| **Modelagem POO** (classes pub/static/privada, herança, polimorfismo) | 20 | `Sensor` abstract → `SensorSolo`, `SensorAr`, `SensorTemperatura`; `Alerta` abstract → `AlertaAtencao`, `AlertaCritico`; `CalculadoraGravidade` estática; campos privados em `RepositorioLogJson`, `ServicoMonitoramento`, `SensorTemperatura` |
-| **Abstração + Interfaces + DI** | 20 | `IRepositorioLog`, `IServicoMonitoramento`; `Sensor` e `Alerta` abstratas; DI via `Microsoft.Extensions.DependencyInjection` no `Program.ConfigurarServicos()` |
-| **Métodos + DateTime** | 15 | Modularização em métodos `static private` no `Program.cs`; `ConsultarHistorico()` filtra por `DateTime` com `AddDays(-n)`; `LogEntry.Quando`, `Sensor.UltimaLeitura`, `Horta.CriadoEm`/`AtualizadoEm` |
-| **Tratamento de exceções** | 10 | `EstoqueInsuficienteException`, `LeituraInvalidaException`; bloco try/catch no menu captura específicas + catch-all (sistemas críticos espaciais não podem quebrar abruptamente) |
-| **Structs e Partial** | 5 | `struct Coordenada` (planetaId + hortaId); `partial class Horta` dividido em `Horta.cs` e `Horta.Operacoes.cs` |
-| **Organização** | 30 | Estrutura de pastas por responsabilidade; nomenclatura em pt-BR; este README; diagramas Mermaid em [docs/fluxo.md](docs/fluxo.md); evidências em [evidencias/](evidencias/) |
-
----
-
 ## Evidências de execução
 
 A sessão de demonstração executa automaticamente os seguintes passos a partir de `evidencias/input-demo.txt`:
@@ -170,6 +157,17 @@ A sessão de demonstração executa automaticamente os seguintes passos a partir
 9. **Encerrar** - saída limpa
 
 O output completo está em [evidencias/execucao-demo.txt](evidencias/execucao-demo.txt) e os logs persistidos em [dados/logs.json](dados/logs.json).
+
+### Capturas de tela
+
+Uma captura por operação do menu:
+
+1. [Listar estufas por planeta](evidencias/opcao-1-listar-estufas.png)
+2. [Leitura via sensor](evidencias/opcao-2-leitura-sensor.png)
+3. [Aplicar composto (H₂O / NH₃)](evidencias/opcao-3-aplicar-composto.png) — e [tratamento da exceção de estoque insuficiente](evidencias/opcao-3-excecao.png)
+4. [Consultar histórico por período](evidencias/opcao-4-historico-periodo.png)
+5. [Listar alertas ativos (polimorfismo, `[EVACUAR]`)](evidencias/opcao-5-alertas-ativos.png)
+6. [Reabastecer estoque](evidencias/opcao-6-reabastecer-estoque.png)
 
 Para reproduzir:
 
@@ -187,7 +185,7 @@ Diagramas de fluxo e hierarquia de classes em formato Mermaid: [docs/fluxo.md](d
 
 ## Decisões de projeto
 
-- **Console App em vez de WinForms/WPF** — a rubrica não pontua UI gráfica, e Console mantém portabilidade entre macOS, Linux e Windows.
+- **Console App em vez de WinForms/WPF** — mantém o foco na lógica de domínio e na portabilidade entre macOS, Linux e Windows, sem o overhead de uma camada gráfica.
 - **Persistência em arquivo JSON** — `System.Text.Json` (built-in), sem necessidade de banco. Permite demonstrar exceções de IO (`IOException`, `JsonException`) naturalmente.
 - **DI manual com `Microsoft.Extensions.DependencyInjection`** — em vez de `dotnet new worker` ou `Host.CreateDefaultBuilder`, mantém o `Program.cs` enxuto e explícito sobre o composition root.
 - **Português em identificadores de domínio** — alinhado com a stack do back-end Java do projeto principal.
