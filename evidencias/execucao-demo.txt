@@ -1,0 +1,196 @@
+
+==================================================
+    TerraForm Control - Console
+    Estufas hermeticas no sistema solar
+    Boot: 2026-06-06 00:11:36
+==================================================
+
+--- menu principal ---
+1. listar estufas por planeta
+2. realizar leitura em estufa (sensor)
+3. aplicar composto (H2O / NH3)
+4. consultar historico por periodo
+5. listar alertas ativos
+6. reabastecer estoque
+0. sair
+opcao: 
+[Lua] gravidade 0,17g - fator consumo 0,751
+  lua-01       Selene-01       (alface  ) | solo    78% | O2  21,0% | umidade    65% | H2O   100% | NH3   100%
+
+[Marte] gravidade 0,38g - fator consumo 0,814
+  marte-01     Ares-01         (tomate  ) | solo    82% | O2  20,5% | umidade    70% | H2O   100% | NH3   100%
+  marte-02     Ares-02         (batata  ) | solo    45% | O2  15,2% | umidade    18% | H2O   100% | NH3    10%
+
+[Europa] gravidade 0,13g - fator consumo 0,739
+  europa-01    Callisto-01     (soja    ) | solo    25% | O2  19,8% | umidade    55% | H2O    15% | NH3   100%
+
+[Tita] gravidade 0,14g - fator consumo 0,742
+  (nenhuma estufa)
+[Terra] gravidade 1,00g - fator consumo 1,000
+  terra-01     Terra-01        (trigo   ) | solo    90% | O2  21,0% | umidade    60% | H2O   100% | NH3   100%
+
+
+pressione ENTER para continuar...
+
+--- menu principal ---
+1. listar estufas por planeta
+2. realizar leitura em estufa (sensor)
+3. aplicar composto (H2O / NH3)
+4. consultar historico por periodo
+5. listar alertas ativos
+6. reabastecer estoque
+0. sair
+opcao: 
+=== alertas ativos ===
+
+Callisto-01 (europa/europa-01):
+  [CRITICO] europa/europa-01 - qualidade do solo critica (25,0%)
+  [ATENCAO] europa/europa-01 - estoque de H2O baixo (15,0%)
+
+Ares-02 (marte/marte-02):
+  [CRITICO] marte/marte-02 - umidade muito baixa (18,0%)
+  [ATENCAO] marte/marte-02 - qualidade do solo baixa (45,0%)
+  [CRITICO] marte/marte-02 - nivel de O2 critico (15,2%) [EVACUAR]
+  [ATENCAO] marte/marte-02 - estoque de NH3 baixo (10,0%)
+
+total: 6 alertas em 5 estufas monitoradas
+
+pressione ENTER para continuar...
+
+--- menu principal ---
+1. listar estufas por planeta
+2. realizar leitura em estufa (sensor)
+3. aplicar composto (H2O / NH3)
+4. consultar historico por periodo
+5. listar alertas ativos
+6. reabastecer estoque
+0. sair
+opcao: 
+estufas disponiveis:
+  1. lua-01       Selene-01
+  2. marte-01     Ares-01
+  3. europa-01    Callisto-01
+  4. terra-01     Terra-01
+  5. marte-02     Ares-02
+escolha (numero): 
+compostos: H2O (umidade + solo), NH3 (nitrogenio solo)
+composto? quantidade (1-50)? 
+[ERRO operacional] estoque insuficiente de H2O: disponivel 15,0%, solicitado 50,0%
+
+pressione ENTER para continuar...
+
+--- menu principal ---
+1. listar estufas por planeta
+2. realizar leitura em estufa (sensor)
+3. aplicar composto (H2O / NH3)
+4. consultar historico por periodo
+5. listar alertas ativos
+6. reabastecer estoque
+0. sair
+opcao: 
+estufas disponiveis:
+  1. lua-01       Selene-01
+  2. marte-01     Ares-01
+  3. europa-01    Callisto-01
+  4. terra-01     Terra-01
+  5. marte-02     Ares-02
+escolha (numero): 
+composto a reabastecer (H2O / NH3)? quantidade (1-100)? OK: estoque de H2O reabastecido em Callisto-01
+
+pressione ENTER para continuar...
+
+--- menu principal ---
+1. listar estufas por planeta
+2. realizar leitura em estufa (sensor)
+3. aplicar composto (H2O / NH3)
+4. consultar historico por periodo
+5. listar alertas ativos
+6. reabastecer estoque
+0. sair
+opcao: 
+estufas disponiveis:
+  1. lua-01       Selene-01
+  2. marte-01     Ares-01
+  3. europa-01    Callisto-01
+  4. terra-01     Terra-01
+  5. marte-02     Ares-02
+escolha (numero): 
+compostos: H2O (umidade + solo), NH3 (nitrogenio solo)
+composto? quantidade (1-50)? OK: 20% H2O aplicado em Callisto-01
+  estado: solo 27% | umidade 71% | H2O 55% | NH3 100%
+
+pressione ENTER para continuar...
+
+--- menu principal ---
+1. listar estufas por planeta
+2. realizar leitura em estufa (sensor)
+3. aplicar composto (H2O / NH3)
+4. consultar historico por periodo
+5. listar alertas ativos
+6. reabastecer estoque
+0. sair
+opcao: 
+=== alertas ativos ===
+
+Callisto-01 (europa/europa-01):
+  [CRITICO] europa/europa-01 - qualidade do solo critica (27,0%)
+
+Ares-02 (marte/marte-02):
+  [CRITICO] marte/marte-02 - umidade muito baixa (18,0%)
+  [ATENCAO] marte/marte-02 - qualidade do solo baixa (45,0%)
+  [CRITICO] marte/marte-02 - nivel de O2 critico (15,2%) [EVACUAR]
+  [ATENCAO] marte/marte-02 - estoque de NH3 baixo (10,0%)
+
+total: 5 alertas em 5 estufas monitoradas
+
+pressione ENTER para continuar...
+
+--- menu principal ---
+1. listar estufas por planeta
+2. realizar leitura em estufa (sensor)
+3. aplicar composto (H2O / NH3)
+4. consultar historico por periodo
+5. listar alertas ativos
+6. reabastecer estoque
+0. sair
+opcao: 
+estufas disponiveis:
+  1. lua-01       Selene-01
+  2. marte-01     Ares-01
+  3. europa-01    Callisto-01
+  4. terra-01     Terra-01
+  5. marte-02     Ares-02
+escolha (numero): 
+sensores disponiveis: solo, ar, temperatura
+qual sensor? 
+[00:11:36] sensor SS-01 (SensorSolo): qualidade do solo: 78,0%
+
+pressione ENTER para continuar...
+
+--- menu principal ---
+1. listar estufas por planeta
+2. realizar leitura em estufa (sensor)
+3. aplicar composto (H2O / NH3)
+4. consultar historico por periodo
+5. listar alertas ativos
+6. reabastecer estoque
+0. sair
+opcao: 
+dias para tras (ex: 7)? 
+=== historico 2026-06-05 00:11 -> 2026-06-06 00:11 | 3 eventos ===
+[2026-06-06 00:11:36] leitura         lua/lua-01     - qualidade do solo: 78,0%
+[2026-06-06 00:11:36] aplicacao       europa/europa-01  - H2O aplicado: 20%
+[2026-06-06 00:11:36] reabastecimento europa/europa-01  - reabastecido 60% de H2O
+
+pressione ENTER para continuar...
+
+--- menu principal ---
+1. listar estufas por planeta
+2. realizar leitura em estufa (sensor)
+3. aplicar composto (H2O / NH3)
+4. consultar historico por periodo
+5. listar alertas ativos
+6. reabastecer estoque
+0. sair
+opcao: 
+encerrando TerraForm Control. uptime preservado.

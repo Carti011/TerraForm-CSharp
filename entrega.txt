@@ -1,0 +1,11 @@
+Turma: 3ESPZ
+
+Alunos:
+Weslley Cardoso              --------- RM 557927
+Fernando Navajas Moraes      --------- RM 555080
+Gabriel Terra Lilla dos Santos --------- RM 554575
+Jose Guilherme Sipauba Costa --------- RM 557274
+Bruna da Costa Candeias      --------- RM 558938
+
+GitHub - Leia README:
+https://github.com/Carti011/TerraForm-CSharp

@@ -1,0 +1,22 @@
+# build
+bin/
+obj/
+out/
+*.user
+*.suo
+*.userprefs
+
+# rider / vs / vscode
+.vs/
+.vscode/
+.idea/
+
+# dados gerados em runtime
+dados/*.json
+
+# sistema operacional
+.DS_Store
+Thumbs.db
+
+# logs
+*.log

@@ -1,0 +1,29 @@
+[
+  {
+    "Id": "45e3d690",
+    "Quando": "2026-06-06T00:11:36.500581-03:00",
+    "Tipo": "reabastecimento",
+    "PlanetaId": "europa",
+    "HortaId": "europa-01",
+    "Descricao": "reabastecido 60% de H2O",
+    "NivelAlerta": null
+  },
+  {
+    "Id": "e17b1035",
+    "Quando": "2026-06-06T00:11:36.510157-03:00",
+    "Tipo": "aplicacao",
+    "PlanetaId": "europa",
+    "HortaId": "europa-01",
+    "Descricao": "H2O aplicado: 20%",
+    "NivelAlerta": null
+  },
+  {
+    "Id": "9fd5b484",
+    "Quando": "2026-06-06T00:11:36.511562-03:00",
+    "Tipo": "leitura",
+    "PlanetaId": "lua",
+    "HortaId": "lua-01",
+    "Descricao": "qualidade do solo: 78,0%",
+    "NivelAlerta": null
+  }
+]
